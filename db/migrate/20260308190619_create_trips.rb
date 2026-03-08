@@ -9,5 +9,8 @@ class CreateTrips < ActiveRecord::Migration[7.1]
 
       t.timestamps
     end
+
+    add_index :trips, :name
+    add_index :trips, :rating
   end
 end
