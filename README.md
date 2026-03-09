@@ -1,14 +1,6 @@
 <div align="center">
- <img src="app-logo.png" alt="logo" width="140"  height="auto" />
   <br/>
   <h1><b>Trip API</b></h1>
-
-<div align="center">
-<h2>ER Diagrma</h2>
-<img width="741" alt="Screenshot 2023-09-25 at 12 07 22" src="./public/jetlogix-db-schema.png">
-
-</div>
-
 </div>
 
 <a name="readme-top"></a>
