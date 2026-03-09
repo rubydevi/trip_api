@@ -19,7 +19,6 @@
   - [Setup .ENV](#setup-env)
   - [Usage](#usage)
   - [Run tests](#run-tests)
-  - [Run API Endpoints](#api-endpoints)
 - [👥 Authors](#authors)
 - [🔭 Future Features](#future-features)
 - [📝 License](#license)
